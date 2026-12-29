@@ -1,0 +1,35 @@
+name: xp_track
+description: Hearth — a private shared expense tracker for a household of three.
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  flutter_riverpod: ^2.6.1
+  go_router: ^14.8.1
+  supabase_flutter: ^2.9.0
+  google_fonts: ^6.2.1
+  fl_chart: ^0.70.2
+  intl: ^0.20.2
+  shared_preferences: ^2.5.3
+  connectivity_plus: ^6.1.4
+  uuid: ^4.5.1
+  image_picker: ^1.1.2
+  path_provider: ^2.1.5
+  share_plus: ^10.1.4
+  collection: ^1.19.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/logo.png

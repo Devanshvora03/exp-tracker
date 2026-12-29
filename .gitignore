@@ -1,0 +1,33 @@
+# Flutter / Dart
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.metadata
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Platform
+**/ios/Pods/
+**/ios/.symlinks/
+**/android/.gradle/
+**/android/local.properties
+**/macos/Flutter/ephemeral/
+
+# Secrets
+.env
+.env.local
+dart_defines.json
+*.jks
+*.keystore
+android/key.properties
+android/app/hearth-release.jks
+
+# OS
+.DS_Store
